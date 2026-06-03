@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title>Imagen de Producto</title>
+  <desc>Imagen de referencia para producto de pizzería</desc>
+  <rect width="600" height="400" fill="#f5f0e7"/>
+  <rect x="50" y="50" width="500" height="300" rx="20" fill="#fff" stroke="#e0c1a0" stroke-width="10"/>
+  <circle cx="300" cy="190" r="96" fill="#f9c46b"/>
+  <circle cx="260" cy="160" r="16" fill="#a54e26"/>
+  <circle cx="330" cy="220" r="18" fill="#a54e26"/>
+  <path d="M250 190a75 75 0 0 0 100 0" fill="#b4863e" opacity="0.35"/>
+  <text x="300" y="340" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#7a5a3c" text-anchor="middle">Imagen</text>
+</svg>

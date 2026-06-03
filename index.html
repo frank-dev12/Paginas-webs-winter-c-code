@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzería Delicia - Las Mejores Pizzas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo-link"> Pizzería El Fredys</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" title="Cambiar tema">
+            <img src="img/icons/new-moon.png" alt="Modo oscuro" class="theme-icon">
+        </button>
+    </nav>
+
+    <!-- Carrusel Hero Section -->
+    <section class="carousel-hero" id="inicio">
+        <div class="carousel-container">
+            <div class="carousel-slide fade">
+                <img src="img/baners/baner1.png" alt="Banner 1">
+            </div>
+            <div class="carousel-slide fade">
+                <img src="img/baners/baner2.png" alt="Banner 2">
+            </div>
+            <div class="carousel-slide fade">
+                <img src="img/baners/baner3.png" alt="Banner 3">
+            </div>
+
+            <!-- Botones de navegación -->
+            <a class="carousel-control prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="carousel-control next" onclick="changeSlide(1)">&#10095;</a>
+        </div>
+
+        <!-- Puntos indicadores -->
+        <div class="carousel-dots">
+            <span class="dot" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+
+        <!-- Contenido superpuesto (opcional) -->
+         <!--
+                <div class="carousel-overlay">
+            <div class="hero-content">
+                <h2>Bienvenido a Pizzería El Fredys</h2>
+                <p>Pizzas artesanales hechas con ingredientes premium</p>
+                <a href="#menu" class="btn btn-primary">Ver Menú</a>
+            </div>
+        </div>
+         -->
+
+
+    </section>
+
+    <!-- Sección de Menú -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Nuestras Categorías</h2>
+            <div class="menu-grid">
+                <!-- Categoría Pizzas -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="img/platos/categoriasimg/pizzas.jpg" alt="Pizzas">
+                    </div>
+                    <div class="category-info">
+                        <h3>Pizzas</h3>
+                        <p>Deliciosas pizzas artesanales con ingredientes premium y variedad de sabores</p>
+                        <a href="carta.html#pizzas" class="btn btn-category">Ver Carta</a>
+                    </div>
+                </div>
+
+                <!-- Categoría Bebidas -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="img/platos/categoriasimg/bebidas.jpg" alt="Bebidas">
+                    </div>
+                    <div class="category-info">
+                        <h3>Bebidas</h3>
+                        <p>Refrescantes bebidas frías y calientes para acompañar tu pedido</p>
+                        <a href="carta.html#bebidas" class="btn btn-category">Ver Carta</a>
+                    </div>
+                </div>
+
+                <!-- Categoría Panes -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="img/platos/categoriasimg/panes.jpg" alt="Panes">
+                    </div>
+                    <div class="category-info">
+                        <h3>Panes Especiales</h3>
+                        <p>Panes horneados frescos con variedades tradicionales e innovadoras</p>
+                        <a href="carta.html#panes" class="btn btn-category">Ver Carta</a>
+                    </div>
+                </div>
+
+                <!-- Categoría Especiales -->
+                <!--
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/300?text=Especiales" alt="Especiales">
+                    </div>
+                    <div class="category-info">
+                        <h3>⭐ Especiales</h3>
+                        <p>Promociones y ofertas especiales que no puedes dejar pasar</p>
+                        <a href="carta.html#especiales" class="btn btn-category">Ver Carta</a>
+                    </div>
+                </div>
+                -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section class="nosotros" id="nosotros">
+        <div class="container">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <h3>Tradición y Calidad desde 1995</h3>
+                    <p>En Pizzería Delicia, nos enorgullece ofrecer las pizzas más deliciosas de la región. Utilizamos solo ingredientes frescos y de primera calidad, siguiendo recetas tradicionales italianas adaptadas a tus gustos.</p>
+                    <p>Nuestro equipo de pizzeros expertos prepara cada pizza con dedicación y pasión, asegurando que cada mordisco sea una experiencia memorable.</p>
+                    <ul class="features">
+                        <li>✓ Ingredientes 100% frescos</li>
+                        <li>✓ Recetas tradicionales italianas</li>
+                        <li>✓ Servicio rápido y eficiente</li>
+                        <li>✓ Entregas a domicilio</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contacto-grid">
+                <div class="contacto-card">
+                    <h3> Ubicación</h3>
+                    <p>Calle Principal 123<br>Tu Ciudad, Código Postal<br>País</p>
+                </div>
+                <div class="contacto-card">
+                    <h3>Teléfono</h3>
+                    <p>+1 (555) 123-4567<br>Disponible de Lun-Dom<br>11:00 AM - 11:00 PM</p>
+                </div>
+                <div class="contacto-card">
+                    <h3> Email</h3>
+                    <p>info@pizzeriadelicia.com<br>pedidos@pizzeriadelicia.com<br>Respuesta en 24 horas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-map">
+                    <h3> Ubicación</h3>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d499452.6825781971!2d-77.23946052932583!3d-12.045304157386894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c3ec2c29e1df%3A0xa9a14eed92331144!2sLima!5e0!3m2!1ses-419!2spe!4v1780452584157!5m2!1ses-419!2spe" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="footer-info">
+                    <h3>Contacto Rápido</h3>
+                    <p><strong>Teléfono:</strong> +1 (555) 123-4567</p>
+                    <p><strong>Email:</strong> info@pizzeriadelicia.com</p>
+                    <p><strong>Horario:</strong> Lun-Dom 11:00 AM - 11:00 PM</p>
+                    <div class="social-links" style="margin-top: 1.5rem;">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="https://wa.me/555123456">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pizzería El Fredys. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/555123456?text=Hola,%20quisiera%20hacer%20un%20pedido" class="whatsapp-btn" target="_blank" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp">
+        <img src="img/icons/whatsapp.png" alt="WhatsApp" class="whatsapp-icon">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
